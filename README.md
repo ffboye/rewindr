@@ -1,10 +1,10 @@
-# Snapdrop
+# Rewindr
 
 **Screenshots, screen recording and instant game clips for Windows, in one small native app.**
 
-Snapdrop lives in the tray. Press a hotkey to grab a region, record the screen, or save the last 30 seconds of what just happened. It's written from scratch in Rust with SDL3: one exe, no Electron, no installer, no background services.
+Rewindr lives in the tray. Press a hotkey to grab a region, record the screen, or save the last 30 seconds of what just happened. It's written from scratch in Rust with SDL3: one exe, no Electron, no installer, no background services.
 
-> Snapdrop is a commercial, closed-source app. This repository is its public home: what it does, release notes and bug reports.
+> Rewindr is a commercial, closed-source app. This repository is its public home: what it does, release notes and bug reports.
 
 ## Features
 
@@ -33,7 +33,7 @@ Snapdrop lives in the tray. Press a hotkey to grab a region, record the screen, 
 - Audio is locked to the video clock, so it doesn't drift on long recordings
 
 ### Survives crashes
-- Video is written in short chunks. After a crash or power loss you lose at most a few seconds, and Snapdrop offers to recover the rest on the next start.
+- Video is written in short chunks. After a crash or power loss you lose at most a few seconds, and Rewindr offers to recover the rest on the next start.
 
 ### Everyday comforts
 - Library and Clips pages with search, filters, hover-scrub previews and quick actions
@@ -60,4 +60,4 @@ Snapdrop lives in the tray. Press a hotkey to grab a region, record the screen, 
 
 ## Status
 
-Snapdrop is in active development, and downloads are coming soon. Ideas and bug reports are welcome in [Issues](../../issues).
+Rewindr is in active development, and downloads are coming soon. Ideas and bug reports are welcome in [Issues](../../issues).
